@@ -6,8 +6,8 @@ from umqtt.simple import MQTTClient
 
 # ____Setting_____
 STUDENT_ID = "D1546971"
-WIFI_SSID = "good morning hi"
-WIFI_PASS = "pm3712mq"
+WIFI_SSID = "XXXXX"
+WIFI_PASS = "XXXXX"
 
 MQTT_BROKER = "mqtt.clearsky.idv.tw"
 MQTT_PORT = 1883
