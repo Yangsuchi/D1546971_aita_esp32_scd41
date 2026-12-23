@@ -110,8 +110,6 @@ uv run main.py
 
 `source/` 裡有電腦端的 `main.py`、`co2_log.csv`、`pyproject.toml` 和 `uv.lock`。程式從目前資料夾讀 CSV，因此先進入 `source/`。執行後輸入一個大於 0 的整數門檻，例如 `1000`，就會印出平均濃度與達到門檻的筆數。
 
-螢幕擷取畫面 2026-12-23 110356.png
-
 ### Node-RED Dashboard
 
 1. 啟動 Node-RED，在執行 Node-RED 的電腦開啟 `http://127.0.0.1:1880/`。
