@@ -10,8 +10,8 @@ from sensor import (
 
 # ____Setting_____
 STUDENT_ID = "D1546971"
-WIFI_SSID = "XXXXX"
-WIFI_PASS = "XXXXX"
+WIFI_SSID = "YOUR_WIFI_SSID"
+WIFI_PASS = "YOUR_WIFI_PASS"
 
 MQTT_BROKER = "mqtt.clearsky.idv.tw"
 MQTT_PORT = 1883
