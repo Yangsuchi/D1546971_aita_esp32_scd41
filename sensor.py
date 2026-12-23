@@ -12,6 +12,7 @@ def init_sensor():
     return i2c.scan()
 
 def crc8(data):
+    """接收感測器資料，回傳 CRC 校驗值。"""
     crc = 0xFF
     for b in data:
         crc ^=b
@@ -32,6 +33,7 @@ def send_cmd_arg(cmd, arg, delay_ms=1):
     time.sleep_ms(delay_ms)
 
 def read_words(n):
+    """讀取並校驗 n 組感測器資料，回傳整數清單。"""
     buf = i2c.readfrom(SCD41_ADDR, n * 3)
     words = []
     for i in range(n):
